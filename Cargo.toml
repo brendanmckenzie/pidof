@@ -1,0 +1,10 @@
+[package]
+name = "pidof"
+version = "0.1.0"
+edition = "2024"
+description = "Find the process ID of a running program"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+sysinfo = "0.32"
